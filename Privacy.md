@@ -1,0 +1,1 @@
+Personal data we use are only necessary for application features and are not be made public, used for other purposes or sold to anyone.
